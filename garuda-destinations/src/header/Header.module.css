@@ -1,0 +1,28 @@
+.navBar{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(10, 27, 85);
+    color: white;
+    display: flex;
+}
+
+.navBar ul{
+    list-style-type: none;
+    overflow: hidden;
+    display: flex;
+}
+
+.navBar li{
+    margin-right: 50px;
+}
+
+.navBar li:hover{
+    color: hsl(203, 100%, 72%);
+    cursor: pointer;
+}
+
+.logo{
+    height: 90%;
+    width: auto;
+    padding: 1px 5px;
+}

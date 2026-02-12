@@ -1,0 +1,31 @@
+.card{
+    background-color: rgb(36, 86, 116);
+    box-shadow: 10px 10px 10px hsla(188, 100%, 63%, 0.194);
+    width: 260px;
+    height: 260px;
+    margin: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+}
+
+.card img{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    width: 90%;
+    height: 55%;
+    border-radius: 10px;
+}
+
+.card h2{
+    font-size: 25px;
+    margin: 0;
+    color: rgb(29, 229, 255);
+}
+
+.card h3{
+    margin: 0;
+    margin-top: 6px;
+    font-size: 15px;
+    color: white
+}
